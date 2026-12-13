@@ -87,10 +87,23 @@
                 <div class="ring-label"><strong id="ringPct">0%</strong><span>klaar</span></div>
               </div>
             </div>
-            <div class="hero-subgoal">
+            <div class="hero-subgoal" data-tot="2026-12-13">
               <span>🏁 Tussendoel · 13 december 2026</span>
               <strong>Bruggenloop 15 km · richting 1:40</strong>
             </div>
+            <div class="hero-subgoal" data-vanaf="2026-12-14" style="display:none">
+              <span>🏅 Doelrace · zondag 14 maart 2027</span>
+              <strong>Je eerste halve marathon · 21,1 km</strong>
+            </div>
+            <script>
+              /* Na de Bruggenloop schuift het tussendoel door naar de halve marathon. */
+              (function () {
+                var vandaag = new Date(); vandaag.setHours(0, 0, 0, 0);
+                var dag = function (t) { var p = t.split("-"); return new Date(+p[0], p[1] - 1, +p[2]); };
+                document.querySelectorAll("[data-tot]").forEach(function (e) { if (vandaag > dag(e.dataset.tot)) e.style.display = "none"; });
+                document.querySelectorAll("[data-vanaf]").forEach(function (e) { if (vandaag >= dag(e.dataset.vanaf)) e.style.display = ""; });
+              })();
+            </script>
           </section>
 
           <!-- Strava-achtige stats -->
@@ -300,7 +313,7 @@
 
     <div id="toast" class="toast" aria-live="polite"></div>
 
-    <script src="app.js?v=1-m2-bugfix-schuifmelding-weeklater-opslag-koppen-rec-smal-wk-opslag3-kop-tr-ct"></script>
+    <script src="app.js?v=1-m2-bugfix-schuifmelding-weeklater-opslag-koppen-rec-smal-wk-opslag3-kop-tr-ct-t1"></script>
 
     <script src="gevoel.js?v=gv2"></script>
     <script src="weekrapport.js?v=wr1"></script>

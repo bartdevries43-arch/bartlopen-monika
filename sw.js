@@ -1,10 +1,10 @@
 /* Eenvoudige offline-cache voor Run Coach. Verhoog CACHE bij elke update. */
-const CACHE = "runcoach-monika-v1-m2-bugfix-schuifmelding-weeklater-opslag-koppen-rec-smal-wk-opslag3-kop-tr-d6-ct-ct2-ct3-ct4-r11";
+const CACHE = "runcoach-monika-v1-m2-bugfix-schuifmelding-weeklater-opslag-koppen-rec-smal-wk-opslag3-kop-tr-d6-ct-ct2-ct3-ct4-t1-r11";
 const ASSETS = [
   "./",
   "./index.html",
   "./styles.css?v=d6-ct-ct2-ct3-ct4", "./decor.svg",
-  "./app.js?v=1-m2-bugfix-schuifmelding-weeklater-opslag-koppen-rec-smal-wk-opslag3-kop-tr-ct",
+  "./app.js?v=1-m2-bugfix-schuifmelding-weeklater-opslag-koppen-rec-smal-wk-opslag3-kop-tr-ct-t1",
   "./gevoel.css?v=gv2",
   "./gevoel.js?v=gv2",
   "./weekrapport.css?v=wr1",

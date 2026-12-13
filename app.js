@@ -622,7 +622,7 @@ const PLAN = [
       "3x 20 sec versnellen, met ruim wandelen ertussen",
       "Bewust makkelijk, dit is een cadeautje aan je benen",
     ] }),
-    zo({ zone: "doel", km: 21.1, kind: "Wedstrijd", title: "🏅 Jouw eerste halve marathon", goal: "21,1 km, gewoon overleven en genieten", blocks: [
+    zo({ zone: "doel", km: 21.1, kind: "Wedstrijd", title: "🏅 Jouw eerste halve marathon", countdown: "eerste halve marathon", goal: "21,1 km, gewoon overleven en genieten", blocks: [
       "Eet 2 tot 3 uur vooraf iets vertrouwds, geen experimenten",
       "Draag de schoenen en kleding waarin je getraind hebt",
       "Start op 7:00 tot 7:15/km. Dit is uitlopen, geen tijdrit",
@@ -957,7 +957,7 @@ function raceInfo() {
   const off = DAY_OFFSET[rs.day] ?? 6;
   const date = dateAtDay((rw.week - 1) * 7 + off);
   const days = Math.round((date.setHours(0, 0, 0, 0) - new Date().setHours(0, 0, 0, 0)) / 864e5);
-  return { days, name: rs.title.replace(/^[^\p{L}\d]+/u, "").trim() };
+  return { days, name: rs.countdown || rs.title.replace(/^[^\p{L}\d]+/u, "").trim() };
 }
 function renderCountdown() {
   const motto = $("heroMotto");
